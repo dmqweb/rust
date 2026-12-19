@@ -1,0 +1,19 @@
+compiler/rustc_span/src/source_map/tests.rs
+  s_f7d690660960df::t_a0adcc0ed72f76 800-809
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612172125.163",
+  "base_commit_sha": "d3373647bc092fee5bc10c5b657502fe8210d443",
+  "prompts": {},
+  "sessions": {
+    "s_f7d690660960df": {
+      "agent_id": {
+        "tool": "github-copilot",
+        "id": "602e8514-e7bc-4cff-840d-8dbd7d375806",
+        "model": "unknown"
+      },
+      "human_author": "dumingqing <dumingqing@didiglobal.com>"
+    }
+  }
+}
